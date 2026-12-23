@@ -27,3 +27,4 @@ label{display:block;font-size:13px;margin:8px 0}label>*{display:block;width:100%
 #aviso{position:fixed;bottom:16px;right:16px;background:var(--t);color:#fff;border-radius:12px;z-index:2000}#aviso:not(:empty){padding:12px 18px}
 @media(max-width:860px){body{margin:0;padding-bottom:70px}aside{inset:auto 0 0 0;width:auto;padding:8px;border:0;border-top:1px solid var(--l)}.marca{display:none}nav{flex-direction:row;overflow-x:auto}nav a{flex-direction:column;gap:2px;font-size:11px;padding:6px 10px}header,main{padding-left:16px;padding-right:16px}.bento{grid-template-columns:minmax(0,1fr)}#aviso{bottom:80px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.sec{margin:16px 0}#globo{height:min(70vh,620px)}.cor{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px}#dir{margin-bottom:6px}
